@@ -14,8 +14,8 @@ return new class extends Migration
         Schema::create('defaultworkschedule', function (Blueprint $table) {
             $table->id();
             $table->string('KeySchedule',255)->unique();
-            $table->timestamp('StartTime');
-            $table->timestamp('EndTime');
+            $table->datetime('StartTime');
+            $table->datetime('EndTime');
             $table->integer('GracePeriodMins')->default(0);
             $table->integer('isActive')->default(1);
             $table->timestamps();
