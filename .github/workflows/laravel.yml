@@ -38,7 +38,7 @@ jobs:
           username: gbwsystem-001
           password: Letmeinpc@123
           protocol: ftp
-          target-path: '/system/'
+          server-dir: '/system/'
           port: 21
           timeout: 120000
           exclude: |
