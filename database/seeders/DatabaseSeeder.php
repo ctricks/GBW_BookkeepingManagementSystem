@@ -16,14 +16,7 @@ class DatabaseSeeder extends Seeder
         $this->call(RoleSeeder::class);
         $this->call(PermissionSeeder::class);
         $this->call(UserSeeder::class);
-        $this->call(CivilStatusSeeder::class);
-        $this->call(GenderSeeder::class);
-        $this->call(LeaveTypeSeeder::class);
-        $this->call(PositionSeeder::class);
-        $this->call(DepartmentSeeder::class);
-        $this->call(EmployeeStatusSeeder::class);
-        $this->call(DefaultWorkScheduleSeeder::class);
-        $this->call(LoanTypeSeeder::class);
-        $this->call(OvertimeTypeSeeder::class);
+        $this->call(ReferenceSeeder::class);
+        $this->call(ChartOfAccountSeeder::class);
     }
 }

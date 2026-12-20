@@ -32,21 +32,8 @@ class Sidebar extends Component
         view()->share('PermissionCount',$PermissionCount);
 
         //For Employee Count
-        $EmployeeCount = Employee::count();
-        view()->share('EmployeeCount',$EmployeeCount);
-        
-        // $CategoryCount = Category::count();
-        // view()->share('CategoryCount',$CategoryCount);
-        
-        // $SubCategoryCount = SubCategory::count();
-        // view()->share('SubCategoryCount',$SubCategoryCount);
-        
-        // $CollectionCount = Collection::count();
-        // view()->share('CollectionCount',$CollectionCount);
-        
-        // $ProductCount = Product::count();
-        // view()->share('ProductCount',$ProductCount);
-    }
+        $EmployeeCount = 0;
+    } 
 
     /**
      * Get the view / contents that represent the component.

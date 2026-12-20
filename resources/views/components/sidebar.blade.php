@@ -8,15 +8,50 @@
         </li>
         @role('admin')
             <li class="nav-item">
-                <a href="{{ route('admin.employee.index') }}"
+                {{-- <a href="{{ route('admin.employee.index') }}"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}"> --}}
+                <a href="#"
                     class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}">
                     <i class="nav-icon fas fa-user"></i>
-                    <p>Employees
-                        <span class="badge badge-info right">{{ $EmployeeCount }}</span>
+                    <p>Sales Invoice / Official Receipt
+                        <span class="badge badge-info right">0</span>
                     </p>
                 </a>
             </li>
             <li class="nav-item">
+                {{-- <a href="{{ route('admin.employee.index') }}"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}"> --}}
+                <a href="#"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}">
+                    <i class="nav-icon fas fa-user"></i>
+                    <p>Supplier Invoice / Expense Receipts
+                        <span class="badge badge-info right">0</span>
+                    </p>
+                </a>
+            </li>
+            <li class="nav-item">
+                {{-- <a href="{{ route('admin.employee.index') }}"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}"> --}}
+                <a href="#"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}">
+                    <i class="nav-icon fas fa-user"></i>
+                    <p>Checks & Petty Cash Vouchers
+                        <span class="badge badge-info right">0</span>
+                    </p>
+                </a>
+            </li>
+            <li class="nav-item">
+                {{-- <a href="{{ route('admin.employee.index') }}"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}"> --}}
+                    <a href="#"
+                    class="nav-link {{ Route::is('admin.employee.index') ? 'active' : '' }}">
+                    <i class="nav-icon fas fa-user"></i>
+                    <p>Bank Statement
+                        <span class="badge badge-info right">0</span>
+                    </p>
+                </a>
+            </li>
+            {{-- <li class="nav-item">
                 <a href="{{ route('admin.user.index') }}"
                     class="nav-link {{ Route::is('admin.user.index') ? 'active' : '' }}">
                     <i class="nav-icon fas fa-user"></i>
@@ -42,7 +77,7 @@
                         <span class="badge badge-danger right">{{ $PermissionCount }}</span>
                     </p>
                 </a>
-            </li>
+            </li> --}}
             {{-- <li class="nav-item">
                 <a href="{{ route('admin.category.index') }}"
                     class="nav-link {{ Route::is('admin.category.index') ? 'active' : '' }}">
@@ -84,107 +119,53 @@
             <a href="#" class="nav-link ">
               <i class="nav-icon fas fa-building green"></i>
               <p>
-                References
+                Configuration Settings
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
             <ul class="nav nav-treeview">
                <li class="nav-item">
-                <a href="{{ route('admin.civilstatus.index') }}"
+                <a href="#"
                     class="nav-link {{ Route::is('admin.civilstatus.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
+                  <i class="nav-icon fas fa-pen "></i>
                    <p style = "text-indent:15em;">
-                    Civil Status
+                    Chart of Accounts
                    </p>
                 </a>
                 </li>
                <li class="nav-item">
-                <a href="{{ route('admin.gender.index') }}"
-                    class="nav-link {{ Route::is('admin.gender.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
+                <a href="{{ route('admin.user.index') }}"
+                    class="nav-link {{ Route::is('admin.user.index') ? 'active' : '' }}">
+                  <i class="nav-icon fas fa-users "></i>
                    <p style = "text-indent:15em;">
-                    Gender
+                    Users
                    </p>
                 </a>
                 </li>
                 <li class="nav-item">
                 <a href="{{ route('admin.position.index') }}"
                     class="nav-link {{ Route::is('admin.position.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
+                  <i class="nav-icon fas fa-address-book "></i>
                    <p style = "text-indent:15em;">
-                    Position
+                    Roles
                    </p>
                 </a>
                 </li>
                 <li class="nav-item">
-                <a href="{{ route('admin.department.index') }}"
-                    class="nav-link {{ Route::is('admin.department.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
+                <a href="{{ route('admin.permission.index') }}"
+                    class="nav-link {{ Route::is('admin.permission.index') ? 'active' : '' }}">
+                  <i class="nav-icon fas fa-check "></i>
                    <p style = "text-indent:15em;">
-                    Department
+                    Permission
                    </p>
                 </a>
                 </li>
                 <li class="nav-item">
-                <a href="{{ route('admin.employeestatus.index') }}"
-                    class="nav-link {{ Route::is('admin.employeestatus.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
+                <a href="{{ route('admin.reference.index') }}"
+                    class="nav-link {{ Route::is('admin.reference.index') ? 'active' : '' }}">
+                  <i class="nav-icon fas fa-list "></i>
                    <p style = "text-indent:15em;">
-                    Employee Status
-                   </p>
-                </a>
-                </li>
-                <li class="nav-item">
-                <a href="{{ route('attendance.leavetype.index') }}"
-                    class="nav-link {{ Route::is('attendance.leavetype.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
-                   <p style = "text-indent:15em;">
-                    Leave Type
-                   </p>
-                </a>
-                </li>
-                <li class="nav-item">
-                <a href="{{ route('admin.loantype.index') }}"
-                    class="nav-link {{ Route::is('admin.loantype.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
-                   <p style = "text-indent:15em;">
-                    Loan Type
-                   </p>
-                </a>
-                </li>
-                <li class="nav-item">
-                <a href="{{ route('attendance.holiday.index') }}"
-                    class="nav-link {{ Route::is('attendance.holiday.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
-                   <p style = "text-indent:15em;">
-                    Holiday
-                   </p>
-                </a>
-                </li>
-                <li class="nav-item">
-                <a href="{{ route('attendance.ssstable.index') }}"
-                    class="nav-link {{ Route::is('attendance.ssstable.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
-                   <p style = "text-indent:15em;">
-                    SSS Reference Table
-                   </p>
-                </a>
-                </li>
-                <li class="nav-item">
-                <a href="{{ route('attendance.taxtable.index') }}"
-                    class="nav-link {{ Route::is('attendance.taxtable.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
-                   <p style = "text-indent:15em;">
-                    TAX Reference Table
-                   </p>
-                </a>
-                </li>
-                <li class="nav-item">
-                <a href="{{ route('attendance.overtimetype.index') }}"
-                    class="nav-link {{ Route::is('attendance.overtimetype.index') ? 'active' : '' }}">
-                  <i class="nav-icon fas fa-building "></i>
-                   <p style = "text-indent:15em;">
-                    Overtime Type
+                    Reference Table
                    </p>
                 </a>
                 </li>
@@ -192,7 +173,7 @@
           </li>
         @endrole
         {{-- For Dropdown menu --}}
-        <li class="nav-item has-treeview ">
+        {{-- <li class="nav-item has-treeview ">
             <a href="#" class="nav-link ">
               <i class="nav-icon fas fa-building green"></i>
               <p>
@@ -397,7 +378,6 @@
                 <i class="nav-icon fas fa-id-card"></i>
                 <p>Profile</p>
             </a>
-        </li>
-
-    </ul>
+        </li>--}}
+    </ul> 
 </nav>
